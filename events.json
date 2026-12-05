@@ -1,0 +1,2345 @@
+{
+  "updated": "2026-12-05T04:56:21Z",
+  "events": [
+    {
+      "title": "00:00 - Cleveland Cavaliers vs Orlando Magic (NBA ESPN) (FHD) (43d)",
+      "cid": "43d3494afe4311794da6cf22eca2ce027f7e7659",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "00:00 - Cleveland Cavaliers vs Orlando Magic (NBA League Pass) (FHD) (3a4)",
+      "cid": "3a4d97d4c76e21e161f4e99966d81db23e14471b",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "00:00 - Cleveland Cavaliers vs Orlando Magic (NBA League Pass) (FHD) (76a)",
+      "cid": "76afa0fa7f8caaf423fafd8ff9805972e0d3755c",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "00:00 - Cleveland Cavaliers vs Orlando Magic (NBA League Pass) (FHD) (8e6)",
+      "cid": "8e695129aeb8a16d5a8b35363c38bb97218a802b",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "00:00 - New York Knicks vs Washington Wizards (NBA ESPN) (FHD) (43d)",
+      "cid": "43d3494afe4311794da6cf22eca2ce027f7e7659",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "00:00 - New York Knicks vs Washington Wizards (NBA League Pass) (FHD) (3a4)",
+      "cid": "3a4d97d4c76e21e161f4e99966d81db23e14471b",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "00:00 - New York Knicks vs Washington Wizards (NBA League Pass) (FHD) (76a)",
+      "cid": "76afa0fa7f8caaf423fafd8ff9805972e0d3755c",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "00:00 - New York Knicks vs Washington Wizards (NBA League Pass) (FHD) (8e6)",
+      "cid": "8e695129aeb8a16d5a8b35363c38bb97218a802b",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "01:00 - Atlanta Hawks vs Philadelphia 76ers (NBA ESPN) (FHD) (43d)",
+      "cid": "43d3494afe4311794da6cf22eca2ce027f7e7659",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "01:00 - Atlanta Hawks vs Philadelphia 76ers (NBA League Pass) (FHD) (3a4)",
+      "cid": "3a4d97d4c76e21e161f4e99966d81db23e14471b",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "01:00 - Atlanta Hawks vs Philadelphia 76ers (NBA League Pass) (FHD) (76a)",
+      "cid": "76afa0fa7f8caaf423fafd8ff9805972e0d3755c",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "01:00 - Atlanta Hawks vs Philadelphia 76ers (NBA League Pass) (FHD) (8e6)",
+      "cid": "8e695129aeb8a16d5a8b35363c38bb97218a802b",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "01:00 - Minnesota Timberwolves vs Los Angeles Clippers (NBA ESPN) (FHD) (43d)",
+      "cid": "43d3494afe4311794da6cf22eca2ce027f7e7659",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "01:00 - Minnesota Timberwolves vs Los Angeles Clippers (NBA League Pass) (FHD) (3a4)",
+      "cid": "3a4d97d4c76e21e161f4e99966d81db23e14471b",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "01:00 - Minnesota Timberwolves vs Los Angeles Clippers (NBA League Pass) (FHD) (76a)",
+      "cid": "76afa0fa7f8caaf423fafd8ff9805972e0d3755c",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "01:00 - Minnesota Timberwolves vs Los Angeles Clippers (NBA League Pass) (FHD) (8e6)",
+      "cid": "8e695129aeb8a16d5a8b35363c38bb97218a802b",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "01:00 - Oklahoma C. Thunder vs Los Angeles Lakers (DAZN Baloncesto 2) (FHD) (409)",
+      "cid": "409f8413468fac1e3f6f4e2fcc3e5ecc37a620a1",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "01:00 - Oklahoma C. Thunder vs Los Angeles Lakers (DAZN Baloncesto 2) (HD) (add)",
+      "cid": "add01077678e4ad3ddb9df802db926573f3ca089",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "01:00 - Oklahoma C. Thunder vs Los Angeles Lakers (NBA ESPN) (FHD) (43d)",
+      "cid": "43d3494afe4311794da6cf22eca2ce027f7e7659",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "01:00 - Oklahoma C. Thunder vs Los Angeles Lakers (NBA League Pass) (FHD) (3a4)",
+      "cid": "3a4d97d4c76e21e161f4e99966d81db23e14471b",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "01:00 - Oklahoma C. Thunder vs Los Angeles Lakers (NBA League Pass) (FHD) (76a)",
+      "cid": "76afa0fa7f8caaf423fafd8ff9805972e0d3755c",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "01:00 - Oklahoma C. Thunder vs Los Angeles Lakers (NBA League Pass) (FHD) (8e6)",
+      "cid": "8e695129aeb8a16d5a8b35363c38bb97218a802b",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "01:30 - Detroit Pistons vs Boston Celtics (NBA ESPN) (FHD) (43d)",
+      "cid": "43d3494afe4311794da6cf22eca2ce027f7e7659",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "01:30 - Detroit Pistons vs Boston Celtics (NBA League Pass) (FHD) (3a4)",
+      "cid": "3a4d97d4c76e21e161f4e99966d81db23e14471b",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "01:30 - Detroit Pistons vs Boston Celtics (NBA League Pass) (FHD) (76a)",
+      "cid": "76afa0fa7f8caaf423fafd8ff9805972e0d3755c",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "01:30 - Detroit Pistons vs Boston Celtics (NBA League Pass) (FHD) (8e6)",
+      "cid": "8e695129aeb8a16d5a8b35363c38bb97218a802b",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "02:00 - Jornada 3 (M+ Golf) (FHD) (652)",
+      "cid": "652a063706138ea00f9e4ee050514e1d2996ee14",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "02:00 - Jornada 4 (M+ Golf) (FHD) (652)",
+      "cid": "652a063706138ea00f9e4ee050514e1d2996ee14",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "02:00 - Rosario Central vs Boca Juniors (M+ Liga de Campeones) (FHD) (1f0)",
+      "cid": "1f0de44e02a173e86e17123f9cd162561f3227dd",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "02:00 - Rosario Central vs Boca Juniors (M+ Liga de Campeones) (FHD) (d5d)",
+      "cid": "d5de19e63a3a302fa47eb4b1b9ff99ec9e623a3b",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "02:00 - Rosario Central vs Boca Juniors (M+ Liga de Campeones) (FHD) (f95)",
+      "cid": "f95fc7fd20d9e5f819f051041fe47fe45377ca12",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "02:00 - Rosario Central vs Boca Juniors (M+ Liga de Campeones) (HD) (840)",
+      "cid": "840056c618948600fc5ea470609e83e3576044c0",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "02:00 - Rosario Central vs Boca Juniors (M+ Vamos) (FHD) (0d1)",
+      "cid": "0d1a7eb1d630e1760e69311ae8c6b3277d57fe9e",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "02:00 Australian Open -  Jornada 3",
+      "cid": "1735ff3141fa3820090fad58dc548a1390accae9",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "02:00 Australian Open -  Jornada 3",
+      "cid": "872608e734992db636eb79426802cd08f4029afb",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "02:20 - Pittsburgh Steelers vs Houston Texans (Cuatro) (FHD) (d63)",
+      "cid": "d631dd998e0c989a944ee8752753a92b51387d22",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "03:00 - Denver Nuggets vs Sacramento Kings (NBA ESPN) (FHD) (43d)",
+      "cid": "43d3494afe4311794da6cf22eca2ce027f7e7659",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "03:00 - Denver Nuggets vs Sacramento Kings (NBA League Pass) (FHD) (3a4)",
+      "cid": "3a4d97d4c76e21e161f4e99966d81db23e14471b",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "03:00 - Denver Nuggets vs Sacramento Kings (NBA League Pass) (FHD) (76a)",
+      "cid": "76afa0fa7f8caaf423fafd8ff9805972e0d3755c",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "03:00 - Denver Nuggets vs Sacramento Kings (NBA League Pass) (FHD) (8e6)",
+      "cid": "8e695129aeb8a16d5a8b35363c38bb97218a802b",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "03:30 - Dallas Mavericks vs San Antonio Spurs (NBA ESPN) (FHD) (43d)",
+      "cid": "43d3494afe4311794da6cf22eca2ce027f7e7659",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "03:30 - Dallas Mavericks vs San Antonio Spurs (NBA League Pass) (FHD) (3a4)",
+      "cid": "3a4d97d4c76e21e161f4e99966d81db23e14471b",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "03:30 - Dallas Mavericks vs San Antonio Spurs (NBA League Pass) (FHD) (76a)",
+      "cid": "76afa0fa7f8caaf423fafd8ff9805972e0d3755c",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "03:30 - Dallas Mavericks vs San Antonio Spurs (NBA League Pass) (FHD) (8e6)",
+      "cid": "8e695129aeb8a16d5a8b35363c38bb97218a802b",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "04:00 - Portland Trail Blazers vs Memphis Grizzlies (NBA ESPN) (FHD) (43d)",
+      "cid": "43d3494afe4311794da6cf22eca2ce027f7e7659",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "04:00 - Portland Trail Blazers vs Memphis Grizzlies (NBA League Pass) (FHD) (3a4)",
+      "cid": "3a4d97d4c76e21e161f4e99966d81db23e14471b",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "04:00 - Portland Trail Blazers vs Memphis Grizzlies (NBA League Pass) (FHD) (76a)",
+      "cid": "76afa0fa7f8caaf423fafd8ff9805972e0d3755c",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "04:00 - Portland Trail Blazers vs Memphis Grizzlies (NBA League Pass) (FHD) (8e6)",
+      "cid": "8e695129aeb8a16d5a8b35363c38bb97218a802b",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "08:15 - IAAF Gold Label Road Races (Esport3) (FHD) (280)",
+      "cid": "280f024f2acb4248760c48bea2b9d3c76e1b8e1d",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "08:15 - IAAF Gold Label Road Races (Esport3) (FHD) (2f1)",
+      "cid": "2f16e7caa3ded1a6fbced59d9bc9d42eb4cb05ea",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "08:15 - IAAF Gold Label Road Races (Esport3) (HD) (976)",
+      "cid": "976b0aa3726a1c3ab7290e9336370791515a4d9e",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "08:15 - IAAF Gold Label Road Races (Eurosport 2) (FHD) (255)",
+      "cid": "255b9874f341dd1c22e1ec1b20e5e3445d64d9ea",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "08:15 - IAAF Gold Label Road Races (Teledeporte) (FHD) (0ec)",
+      "cid": "0eca0a78151c83e49a129951dd5fecdddc79282a",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "08:15 - IAAF Gold Label Road Races (Teledeporte) (FHD) (ef1)",
+      "cid": "ef1a67de5f0b3ee656c97c16df33e427df9425b1",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "08:15 - IAAF Gold Label Road Races (Teledeporte) (HD) (168)",
+      "cid": "168aae53458c256e8bf17d310a340b4f49ed1501",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "08:15 - IAAF Gold Label Road Races (À Punt) (FHD) (56e)",
+      "cid": "56e4a44e176b80b41fd291c172d3c6180a48108a",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "08:15 - IAAF Gold Label Road Races (À Punt) (FHD) (d95)",
+      "cid": "d959d04c1522e7d719500701cb65405f8991e09e",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "09:25 NCAA -  5km Salida en masa",
+      "cid": "05004eac5955c789c41c4799cfedcf3b4468cb4a",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "09:25 NCAA -  5km Salida en masa",
+      "cid": "62a5750be4d2218b1064f83afaac4770fd92350d",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "10:00 - Atlético Torcal FS vs LBTL Alcantarilla FS (Teledeporte) (FHD) (0ec)",
+      "cid": "0eca0a78151c83e49a129951dd5fecdddc79282a",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "10:00 - Atlético Torcal FS vs LBTL Alcantarilla FS (Teledeporte) (FHD) (ef1)",
+      "cid": "ef1a67de5f0b3ee656c97c16df33e427df9425b1",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "10:00 - Atlético Torcal FS vs LBTL Alcantarilla FS (Teledeporte) (HD) (168)",
+      "cid": "168aae53458c256e8bf17d310a340b4f49ed1501",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "10:00 - Jornada 3 (M+ Golf) (FHD) (652)",
+      "cid": "652a063706138ea00f9e4ee050514e1d2996ee14",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "10:00 - Jornada 4 (M+ Golf) (FHD) (652)",
+      "cid": "652a063706138ea00f9e4ee050514e1d2996ee14",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "10:00 Nedbank Golf Challenge -  Jornada 2",
+      "cid": "1735ff3141fa3820090fad58dc548a1390accae9",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "10:00 Nedbank Golf Challenge -  Jornada 2",
+      "cid": "872608e734992db636eb79426802cd08f4029afb",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "10:00 Tarragona Open -  1/4 de final femenino - FIP Finals",
+      "cid": "86262568aa72b956b06ac67b1c310a32248a0e98",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "10:00 Tarragona Open -  1/4 de final femenino - FIP Finals",
+      "cid": "acb510858f34c3c6fd5f79395b031abd6885c2b3",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "10:00 Tarragona Open -  1/4 de final femenino - FIP Finals",
+      "cid": "af393f93814d03160d48d2730759593b7bea5b47",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "10:00 Tarragona Open -  1/4 de final femenino - FIP Finals",
+      "cid": "f35418bcdbdf47c2d88adef411e9ed15cb2ccc38",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "10:15 - G.P. Abu Dhabi (Yas Marina) Carrera 2 (DAZN F1) (FHD) (103)",
+      "cid": "103960d205a386d093beb4b220ca94d0050aea1e",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "10:15 - G.P. Abu Dhabi (Yas Marina) Carrera 2 (DAZN F1) (FHD) (295)",
+      "cid": "295605d40eee5ba2b9edbae2c69db08e531701e2",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "10:15 - G.P. Abu Dhabi (Yas Marina) Carrera 2 (DAZN F1) (FHD) (55c)",
+      "cid": "55ccb5be2bd7e5044c689d4defd05dc517a3b6da",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "10:15 - G.P. Abu Dhabi (Yas Marina) Carrera 2 (DAZN F1) (HD) (c38)",
+      "cid": "c38f839dc3abffba543e222f49b4f877ca3585b7",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "10:15 - G.P. Abu Dhabi (Yas Marina) Carrera 2 (DAZN F1) (HD) (f2a)",
+      "cid": "f2a960329b320cdbbad62293cc24497fba34ea9b",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "10:30 Euroliga - Liga Regular Libres 1",
+      "cid": "c21d60fa884b24f3cedcb1110b84ac2bcb0c2d19",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "10:30 Euroliga - Liga Regular Libres 1",
+      "cid": "d65257bb934b73647374224fd62d836815804be2",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "10:30 Euroliga - Liga Regular Libres 1",
+      "cid": "ee4646aae30d862e0d9d453998a344a60aaa7cde",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "10:45 Miami Open -  Trampolín normal - Día 1",
+      "cid": "05004eac5955c789c41c4799cfedcf3b4468cb4a",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "10:45 Miami Open -  Trampolín normal - Día 1",
+      "cid": "62a5750be4d2218b1064f83afaac4770fd92350d",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "11:00 - Sesión Vespertina Pekín - Piscina corta (Teledeporte) (FHD) (0ec)",
+      "cid": "0eca0a78151c83e49a129951dd5fecdddc79282a",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "11:00 - Sesión Vespertina Pekín - Piscina corta (Teledeporte) (FHD) (ef1)",
+      "cid": "ef1a67de5f0b3ee656c97c16df33e427df9425b1",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "11:00 - Sesión Vespertina Pekín - Piscina corta (Teledeporte) (HD) (168)",
+      "cid": "168aae53458c256e8bf17d310a340b4f49ed1501",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "11:30 - G.P. Abu Dhabi (Yas Marina) Libres 3 (DAZN F1) (FHD) (103)",
+      "cid": "103960d205a386d093beb4b220ca94d0050aea1e",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "11:30 - G.P. Abu Dhabi (Yas Marina) Libres 3 (DAZN F1) (FHD) (295)",
+      "cid": "295605d40eee5ba2b9edbae2c69db08e531701e2",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "11:30 - G.P. Abu Dhabi (Yas Marina) Libres 3 (DAZN F1) (FHD) (55c)",
+      "cid": "55ccb5be2bd7e5044c689d4defd05dc517a3b6da",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "11:30 - G.P. Abu Dhabi (Yas Marina) Libres 3 (DAZN F1) (HD) (c38)",
+      "cid": "c38f839dc3abffba543e222f49b4f877ca3585b7",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "11:30 - G.P. Abu Dhabi (Yas Marina) Libres 3 (DAZN F1) (HD) (f2a)",
+      "cid": "f2a960329b320cdbbad62293cc24497fba34ea9b",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "12:00 - Basquet Girona vs Barça Basket (DAZN Baloncesto 2) (FHD) (409)",
+      "cid": "409f8413468fac1e3f6f4e2fcc3e5ecc37a620a1",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "12:00 - Basquet Girona vs Barça Basket (DAZN Baloncesto 2) (HD) (add)",
+      "cid": "add01077678e4ad3ddb9df802db926573f3ca089",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "12:00 - CB Jairis vs Ensino Lugo (M+ Baloncesto 2) (FHD) (909)",
+      "cid": "909c0f4f8d8bace50cf4576576ad5d85649e31ea",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "12:00 - Final Femenina FIP Finals (Esport3) (FHD) (280)",
+      "cid": "280f024f2acb4248760c48bea2b9d3c76e1b8e1d",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "12:00 - Final Femenina FIP Finals (Esport3) (FHD) (2f1)",
+      "cid": "2f16e7caa3ded1a6fbced59d9bc9d42eb4cb05ea",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "12:00 - Final Femenina FIP Finals (Esport3) (HD) (976)",
+      "cid": "976b0aa3726a1c3ab7290e9336370791515a4d9e",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "12:00 - Final Femenina FIP Finals (M+ Deportes) (FHD) (860)",
+      "cid": "860db1c4049622f5f383680d759cc9629d85fca2",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "12:00 - Final Femenina FIP Finals (M+ Deportes) (FHD) (954)",
+      "cid": "95496de55805b021a8f3b78f3842c3cc5a11ea81",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "12:00 - Final Femenina FIP Finals (M+ Deportes) (HD) (23d)",
+      "cid": "23dafc84a05a5492aa029ba82057ed0e5ab76804",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "12:00 - Final Femenina FIP Finals (M+ Vamos) (FHD) (0d1)",
+      "cid": "0d1a7eb1d630e1760e69311ae8c6b3277d57fe9e",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "12:00 - Joventut Badalona B vs Monbus Obradoiro B (DAZN Baloncesto) (FHD) (131)",
+      "cid": "131cc8c9f54e179e26651d79623f346fe0d97a74",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "12:00 - Joventut Badalona B vs Monbus Obradoiro B (DAZN Baloncesto) (FHD) (197)",
+      "cid": "197bc4543a34b3667c4bd0ae5756fdd0b1c525f3",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "12:00 - Joventut Badalona B vs Monbus Obradoiro B (DAZN Baloncesto) (FHD) (8a9)",
+      "cid": "8a9732eb065d0b18dbd202d014fcf9716f52ae00",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "12:00 - Joventut Badalona B vs Monbus Obradoiro B (DAZN Baloncesto) (HD) (3cc)",
+      "cid": "3cc524b7fd999998c0d14c478e6f9391eb7fdf23",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "12:00 - Joventut Badalona B vs Monbus Obradoiro B (DAZN Baloncesto) (HD) (dd5)",
+      "cid": "dd59d152fcddfe025466895690e7a4b79377871d",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "12:00 - Kids&Us Manresa vs Básquet Coruña (DAZN Baloncesto 3) (FHD) (94d)",
+      "cid": "94d7de313f018ddd68a7b13b5237f2fe3064c955",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "12:00 - Kids&Us Manresa vs Básquet Coruña (DAZN Baloncesto 3) (HD) (baf)",
+      "cid": "bafcab6b8c64994f362e3683a096cc0d2eedaceb",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "12:00 - RM Castilla vs Real Jaén (RFEF TV) (FHD) (104)",
+      "cid": "10485266e6d037d536f38c0428b3008b13cc8697",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "12:00 - RM Castilla vs Real Jaén (RFEF TV) (FHD) (1e9)",
+      "cid": "1e99835c89e15cb5b77867e5410a9589dc13519b",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "12:00 - Semifinal Femenina FIP Finals (Esport3) (FHD) (280)",
+      "cid": "280f024f2acb4248760c48bea2b9d3c76e1b8e1d",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "12:00 - Semifinal Femenina FIP Finals (Esport3) (FHD) (2f1)",
+      "cid": "2f16e7caa3ded1a6fbced59d9bc9d42eb4cb05ea",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "12:00 - Semifinal Femenina FIP Finals (Esport3) (HD) (976)",
+      "cid": "976b0aa3726a1c3ab7290e9336370791515a4d9e",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "12:00 - Semifinal Femenina FIP Finals (M+ Deportes) (FHD) (860)",
+      "cid": "860db1c4049622f5f383680d759cc9629d85fca2",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "12:00 - Semifinal Femenina FIP Finals (M+ Deportes) (FHD) (954)",
+      "cid": "95496de55805b021a8f3b78f3842c3cc5a11ea81",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "12:00 - Semifinal Femenina FIP Finals (M+ Deportes) (HD) (23d)",
+      "cid": "23dafc84a05a5492aa029ba82057ed0e5ab76804",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "12:00 - Semifinal Femenina FIP Finals (M+ Vamos) (FHD) (0d1)",
+      "cid": "0d1a7eb1d630e1760e69311ae8c6b3277d57fe9e",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "12:00 - Sesión Vespertina Pekín - Piscina corta (Teledeporte) (FHD) (0ec)",
+      "cid": "0eca0a78151c83e49a129951dd5fecdddc79282a",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "12:00 - Sesión Vespertina Pekín - Piscina corta (Teledeporte) (FHD) (ef1)",
+      "cid": "ef1a67de5f0b3ee656c97c16df33e427df9425b1",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "12:00 - Sesión Vespertina Pekín - Piscina corta (Teledeporte) (HD) (168)",
+      "cid": "168aae53458c256e8bf17d310a340b4f49ed1501",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "12:00 - Valencia Basket B vs Barça Basket B (DAZN Baloncesto 2) (FHD) (409)",
+      "cid": "409f8413468fac1e3f6f4e2fcc3e5ecc37a620a1",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "12:00 - Valencia Basket B vs Barça Basket B (DAZN Baloncesto 2) (HD) (add)",
+      "cid": "add01077678e4ad3ddb9df802db926573f3ca089",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "12:00 Campeonato del Mundo -  10km salida por intervalos estilo clásico",
+      "cid": "12a4595f177744ff0d7312c411db81893bc78727",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "12:00 Campeonato del Mundo -  10km salida por intervalos estilo clásico",
+      "cid": "32fcf8e1513049ef9f90d08ba9040fe34b01d9fd",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "12:00 Campeonato del Mundo -  Sesión Vespertina - Pekín - Piscina corta",
+      "cid": "4048be88f84250719e864868e537612f389df48e",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "12:00 Euroliga - Liga Regular Clasificación",
+      "cid": "c21d60fa884b24f3cedcb1110b84ac2bcb0c2d19",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "12:00 Euroliga - Liga Regular Clasificación",
+      "cid": "d65257bb934b73647374224fd62d836815804be2",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "12:00 Euroliga - Liga Regular Clasificación",
+      "cid": "ee4646aae30d862e0d9d453998a344a60aaa7cde",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "12:00 Tarragona Open -  1/4 de final masculino - FIP Finals",
+      "cid": "86262568aa72b956b06ac67b1c310a32248a0e98",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "12:00 Tarragona Open -  1/4 de final masculino - FIP Finals",
+      "cid": "acb510858f34c3c6fd5f79395b031abd6885c2b3",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "12:00 Tarragona Open -  1/4 de final masculino - FIP Finals",
+      "cid": "af393f93814d03160d48d2730759593b7bea5b47",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "12:00 Tarragona Open -  1/4 de final masculino - FIP Finals",
+      "cid": "f35418bcdbdf47c2d88adef411e9ed15cb2ccc38",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "12:15 - Casademont Zaragoza vs Spar Girona (M+ Baloncesto) (FHD) (c16)",
+      "cid": "c163653b1f2640f6e540ce7eb12f5dd5cb7207f1",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "12:30 - Real Madrid Baloncesto vs MoraBanc Andorra (DAZN Baloncesto) (FHD) (131)",
+      "cid": "131cc8c9f54e179e26651d79623f346fe0d97a74",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "12:30 - Real Madrid Baloncesto vs MoraBanc Andorra (DAZN Baloncesto) (FHD) (197)",
+      "cid": "197bc4543a34b3667c4bd0ae5756fdd0b1c525f3",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "12:30 - Real Madrid Baloncesto vs MoraBanc Andorra (DAZN Baloncesto) (FHD) (8a9)",
+      "cid": "8a9732eb065d0b18dbd202d014fcf9716f52ae00",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "12:30 - Real Madrid Baloncesto vs MoraBanc Andorra (DAZN Baloncesto) (HD) (3cc)",
+      "cid": "3cc524b7fd999998c0d14c478e6f9391eb7fdf23",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "12:30 - Real Madrid Baloncesto vs MoraBanc Andorra (DAZN Baloncesto) (HD) (dd5)",
+      "cid": "dd59d152fcddfe025466895690e7a4b79377871d",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "13:00 Copa -  Sorteo 3ª Ronda",
+      "cid": "4048be88f84250719e864868e537612f389df48e",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "13:00 Copa -  Sorteo 3ª Ronda",
+      "cid": "fa931cbc87dc9d66fdd30a9644e054b403960056",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "13:15 - G.P. Abu Dhabi (Yas Marina) Carrera 1 (DAZN F1) (FHD) (103)",
+      "cid": "103960d205a386d093beb4b220ca94d0050aea1e",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "13:15 - G.P. Abu Dhabi (Yas Marina) Carrera 1 (DAZN F1) (FHD) (295)",
+      "cid": "295605d40eee5ba2b9edbae2c69db08e531701e2",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "13:15 - G.P. Abu Dhabi (Yas Marina) Carrera 1 (DAZN F1) (FHD) (55c)",
+      "cid": "55ccb5be2bd7e5044c689d4defd05dc517a3b6da",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "13:15 - G.P. Abu Dhabi (Yas Marina) Carrera 1 (DAZN F1) (HD) (c38)",
+      "cid": "c38f839dc3abffba543e222f49b4f877ca3585b7",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "13:15 - G.P. Abu Dhabi (Yas Marina) Carrera 1 (DAZN F1) (HD) (f2a)",
+      "cid": "f2a960329b320cdbbad62293cc24497fba34ea9b",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "13:30 - BM Villa de Aranda vs BM Cangas (Teledeporte) (FHD) (0ec)",
+      "cid": "0eca0a78151c83e49a129951dd5fecdddc79282a",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "13:30 - BM Villa de Aranda vs BM Cangas (Teledeporte) (FHD) (ef1)",
+      "cid": "ef1a67de5f0b3ee656c97c16df33e427df9425b1",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "13:30 - BM Villa de Aranda vs BM Cangas (Teledeporte) (HD) (168)",
+      "cid": "168aae53458c256e8bf17d310a340b4f49ed1501",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "13:30 - Chelsea vs Liverpool (DAZN 1) (HD) (284)",
+      "cid": "28424d523d5c970e75206f4fbcffd99895f10f35",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "13:30 - Chelsea vs Liverpool (DAZN 1) (HD) (31c)",
+      "cid": "31c1bd0e1042d57254cf7c23d4d691eadbd1abb9",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "13:30 - Chelsea vs Liverpool (M+ Liga de Campeones) (FHD) (1f0)",
+      "cid": "1f0de44e02a173e86e17123f9cd162561f3227dd",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "13:30 - Chelsea vs Liverpool (M+ Liga de Campeones) (FHD) (d5d)",
+      "cid": "d5de19e63a3a302fa47eb4b1b9ff99ec9e623a3b",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "13:30 - Chelsea vs Liverpool (M+ Liga de Campeones) (FHD) (f95)",
+      "cid": "f95fc7fd20d9e5f819f051041fe47fe45377ca12",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "13:30 - Chelsea vs Liverpool (M+ Liga de Campeones) (HD) (840)",
+      "cid": "840056c618948600fc5ea470609e83e3576044c0",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "13:30 - Chelsea vs Liverpool (MOVISTAR PLUS) (FHD) (95a)",
+      "cid": "95a4c66f2f7c7c3a39006d04ad8fa77109696e97",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "13:30 - España vs Argentina (Teledeporte) (FHD) (0ec)",
+      "cid": "0eca0a78151c83e49a129951dd5fecdddc79282a",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "13:30 - España vs Argentina (Teledeporte) (FHD) (ef1)",
+      "cid": "ef1a67de5f0b3ee656c97c16df33e427df9425b1",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "13:30 - España vs Argentina (Teledeporte) (HD) (168)",
+      "cid": "168aae53458c256e8bf17d310a340b4f49ed1501",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "13:40 Miami Open -  5km Gundersen",
+      "cid": "12a4595f177744ff0d7312c411db81893bc78727",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "13:40 Miami Open -  5km Gundersen",
+      "cid": "32fcf8e1513049ef9f90d08ba9040fe34b01d9fd",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "14:00 - Final Masculina FIP Finals (Esport3) (FHD) (280)",
+      "cid": "280f024f2acb4248760c48bea2b9d3c76e1b8e1d",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "14:00 - Final Masculina FIP Finals (Esport3) (FHD) (2f1)",
+      "cid": "2f16e7caa3ded1a6fbced59d9bc9d42eb4cb05ea",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "14:00 - Final Masculina FIP Finals (Esport3) (HD) (976)",
+      "cid": "976b0aa3726a1c3ab7290e9336370791515a4d9e",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "14:00 - Final Masculina FIP Finals (M+ Deportes) (FHD) (860)",
+      "cid": "860db1c4049622f5f383680d759cc9629d85fca2",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "14:00 - Final Masculina FIP Finals (M+ Deportes) (FHD) (954)",
+      "cid": "95496de55805b021a8f3b78f3842c3cc5a11ea81",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "14:00 - Final Masculina FIP Finals (M+ Deportes) (HD) (23d)",
+      "cid": "23dafc84a05a5492aa029ba82057ed0e5ab76804",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "14:00 - Final Masculina FIP Finals (M+ Vamos) (FHD) (0d1)",
+      "cid": "0d1a7eb1d630e1760e69311ae8c6b3277d57fe9e",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "14:00 - G.P. Abu Dhabi (Yas Marina) Carrera (DAZN F1) (FHD) (103)",
+      "cid": "103960d205a386d093beb4b220ca94d0050aea1e",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "14:00 - G.P. Abu Dhabi (Yas Marina) Carrera (DAZN F1) (FHD) (295)",
+      "cid": "295605d40eee5ba2b9edbae2c69db08e531701e2",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "14:00 - G.P. Abu Dhabi (Yas Marina) Carrera (DAZN F1) (FHD) (55c)",
+      "cid": "55ccb5be2bd7e5044c689d4defd05dc517a3b6da",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "14:00 - G.P. Abu Dhabi (Yas Marina) Carrera (DAZN F1) (HD) (c38)",
+      "cid": "c38f839dc3abffba543e222f49b4f877ca3585b7",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "14:00 - G.P. Abu Dhabi (Yas Marina) Carrera (DAZN F1) (HD) (f2a)",
+      "cid": "f2a960329b320cdbbad62293cc24497fba34ea9b",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "14:00 - Osasuna vs Elche (M+ LALIGA 2) (FHD) (e24)",
+      "cid": "e240473411c361c678dc7819e14ed83c5744e126",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "14:00 - Racing Santander vs Deportivo (M+ LaLiga) (FHD) (64c)",
+      "cid": "64c8942cc3a7d51ca21ae219887336cd3c43f083",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "14:00 - Racing Santander vs Deportivo (M+ LaLiga) (FHD) (cb2)",
+      "cid": "cb2d111a304bb5a1b9770e9f331148155045717d",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "14:00 - Racing Santander vs Deportivo (M+ LaLiga) (FHD) (faf)",
+      "cid": "faff1685aede16cf4347e3071f5b9d2d78e2b983",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "14:00 - Racing Santander vs Deportivo (M+ LaLiga) (HD) (e2e)",
+      "cid": "e2e77a9286f288041a9e981b6524b655723897ec",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "14:00 - Racing Santander vs Deportivo (M+ LaLiga) (HD) (e80)",
+      "cid": "e80fc6192b49b080d9cc87f3f448dcb408a4c6e6",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "14:00 - Semifinal Masculina FIP Finals (Esport3) (FHD) (280)",
+      "cid": "280f024f2acb4248760c48bea2b9d3c76e1b8e1d",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "14:00 - Semifinal Masculina FIP Finals (Esport3) (FHD) (2f1)",
+      "cid": "2f16e7caa3ded1a6fbced59d9bc9d42eb4cb05ea",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "14:00 - Semifinal Masculina FIP Finals (Esport3) (HD) (976)",
+      "cid": "976b0aa3726a1c3ab7290e9336370791515a4d9e",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "14:00 - Semifinal Masculina FIP Finals (M+ Deportes) (FHD) (860)",
+      "cid": "860db1c4049622f5f383680d759cc9629d85fca2",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "14:00 - Semifinal Masculina FIP Finals (M+ Deportes) (FHD) (954)",
+      "cid": "95496de55805b021a8f3b78f3842c3cc5a11ea81",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "14:00 - Semifinal Masculina FIP Finals (M+ Deportes) (HD) (23d)",
+      "cid": "23dafc84a05a5492aa029ba82057ed0e5ab76804",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "14:00 - Semifinal Masculina FIP Finals (M+ Vamos) (FHD) (0d1)",
+      "cid": "0d1a7eb1d630e1760e69311ae8c6b3277d57fe9e",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "14:00 Campeonato del Reino Unido -  Cuartos de final",
+      "cid": "05004eac5955c789c41c4799cfedcf3b4468cb4a",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "14:00 Campeonato del Reino Unido -  Cuartos de final",
+      "cid": "62a5750be4d2218b1064f83afaac4770fd92350d",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "14:00 Euroliga - Liga Regular Libres 2",
+      "cid": "c21d60fa884b24f3cedcb1110b84ac2bcb0c2d19",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "14:00 Euroliga - Liga Regular Libres 2",
+      "cid": "d65257bb934b73647374224fd62d836815804be2",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "14:00 Euroliga - Liga Regular Libres 2",
+      "cid": "ee4646aae30d862e0d9d453998a344a60aaa7cde",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "14:00 Tarragona Open -  1/4 de final femenino - FIP Finals",
+      "cid": "acb510858f34c3c6fd5f79395b031abd6885c2b3",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "14:00 Tarragona Open -  1/4 de final femenino - FIP Finals",
+      "cid": "af393f93814d03160d48d2730759593b7bea5b47",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "14:10 Miami Open -  Esprín (10km)",
+      "cid": "12a4595f177744ff0d7312c411db81893bc78727",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "14:10 Miami Open -  Esprín (10km)",
+      "cid": "32fcf8e1513049ef9f90d08ba9040fe34b01d9fd",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "14:30 - Noia Portus Apostoli FS vs Manzanares FS (Teledeporte) (FHD) (0ec)",
+      "cid": "0eca0a78151c83e49a129951dd5fecdddc79282a",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "14:30 - Noia Portus Apostoli FS vs Manzanares FS (Teledeporte) (FHD) (ef1)",
+      "cid": "ef1a67de5f0b3ee656c97c16df33e427df9425b1",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "14:30 - Noia Portus Apostoli FS vs Manzanares FS (Teledeporte) (HD) (168)",
+      "cid": "168aae53458c256e8bf17d310a340b4f49ed1501",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "15:00 - Everton vs Fulham (DAZN 1) (HD) (284)",
+      "cid": "28424d523d5c970e75206f4fbcffd99895f10f35",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "15:00 - Everton vs Fulham (DAZN 1) (HD) (31c)",
+      "cid": "31c1bd0e1042d57254cf7c23d4d691eadbd1abb9",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "15:00 - G.P. Abu Dhabi (Yas Marina) Clasificación (DAZN F1) (FHD) (103)",
+      "cid": "103960d205a386d093beb4b220ca94d0050aea1e",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "15:00 - G.P. Abu Dhabi (Yas Marina) Clasificación (DAZN F1) (FHD) (295)",
+      "cid": "295605d40eee5ba2b9edbae2c69db08e531701e2",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "15:00 - G.P. Abu Dhabi (Yas Marina) Clasificación (DAZN F1) (FHD) (55c)",
+      "cid": "55ccb5be2bd7e5044c689d4defd05dc517a3b6da",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "15:00 - G.P. Abu Dhabi (Yas Marina) Clasificación (DAZN F1) (HD) (c38)",
+      "cid": "c38f839dc3abffba543e222f49b4f877ca3585b7",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "15:00 - G.P. Abu Dhabi (Yas Marina) Clasificación (DAZN F1) (HD) (f2a)",
+      "cid": "f2a960329b320cdbbad62293cc24497fba34ea9b",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "15:00 - Newcastle vs Sunderland (DAZN 2) (FHD) (9ad)",
+      "cid": "9adc5404e95832b3a671a61c0f5eee8aca517c58",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "15:00 - Newcastle vs Sunderland (DAZN 2) (HD) (148)",
+      "cid": "148ce09d17e611578d57218e99fedb9319633846",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "15:30 - Schalke 04 vs Borussia Dortmund (M+ Vamos 2) (HD) (f13)",
+      "cid": "f1343bf9e20920f9f96630d2fccc2982513f4099",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "15:35 Miami Open -  Trampolín largo - Día 1",
+      "cid": "05004eac5955c789c41c4799cfedcf3b4468cb4a",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "15:35 Miami Open -  Trampolín largo - Día 1",
+      "cid": "12a4595f177744ff0d7312c411db81893bc78727",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "15:35 Miami Open -  Trampolín largo - Día 1",
+      "cid": "32fcf8e1513049ef9f90d08ba9040fe34b01d9fd",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "15:35 Miami Open -  Trampolín largo - Día 1",
+      "cid": "62a5750be4d2218b1064f83afaac4770fd92350d",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "16:00 - AD Mérida vs Zamora (RFEF TV) (FHD) (104)",
+      "cid": "10485266e6d037d536f38c0428b3008b13cc8697",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "16:00 - AD Mérida vs Zamora (RFEF TV) (FHD) (1e9)",
+      "cid": "1e99835c89e15cb5b77867e5410a9589dc13519b",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "16:00 - Aston Villa vs Crystal Palace (DAZN 2) (FHD) (9ad)",
+      "cid": "9adc5404e95832b3a671a61c0f5eee8aca517c58",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "16:00 - Aston Villa vs Crystal Palace (DAZN 2) (HD) (148)",
+      "cid": "148ce09d17e611578d57218e99fedb9319633846",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "16:00 - Bournemouth vs Hull City (DAZN 3) (FHD) (94f)",
+      "cid": "94f6d749ae77f583c43bab7732e2466c07ee9821",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "16:00 - Manchester Utd. vs Coventry City (DAZN 1) (HD) (284)",
+      "cid": "28424d523d5c970e75206f4fbcffd99895f10f35",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "16:00 - Manchester Utd. vs Coventry City (DAZN 1) (HD) (31c)",
+      "cid": "31c1bd0e1042d57254cf7c23d4d691eadbd1abb9",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "16:00 - Ponferradina vs UD Logroñés (RFEF TV) (FHD) (104)",
+      "cid": "10485266e6d037d536f38c0428b3008b13cc8697",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "16:00 - Ponferradina vs UD Logroñés (RFEF TV) (FHD) (1e9)",
+      "cid": "1e99835c89e15cb5b77867e5410a9589dc13519b",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "16:00 - Semifinal Femenina FIP Finals (Esport3) (FHD) (280)",
+      "cid": "280f024f2acb4248760c48bea2b9d3c76e1b8e1d",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "16:00 - Semifinal Femenina FIP Finals (Esport3) (FHD) (2f1)",
+      "cid": "2f16e7caa3ded1a6fbced59d9bc9d42eb4cb05ea",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "16:00 - Semifinal Femenina FIP Finals (Esport3) (HD) (976)",
+      "cid": "976b0aa3726a1c3ab7290e9336370791515a4d9e",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "16:00 - Semifinal Femenina FIP Finals (M+ Deportes) (FHD) (860)",
+      "cid": "860db1c4049622f5f383680d759cc9629d85fca2",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "16:00 - Semifinal Femenina FIP Finals (M+ Deportes) (FHD) (954)",
+      "cid": "95496de55805b021a8f3b78f3842c3cc5a11ea81",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "16:00 - Semifinal Femenina FIP Finals (M+ Deportes) (HD) (23d)",
+      "cid": "23dafc84a05a5492aa029ba82057ed0e5ab76804",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "16:00 Tarragona Open -  1/4 de final femenino - FIP Finals",
+      "cid": "acb510858f34c3c6fd5f79395b031abd6885c2b3",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "16:00 Tarragona Open -  1/4 de final femenino - FIP Finals",
+      "cid": "af393f93814d03160d48d2730759593b7bea5b47",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "16:05 - Harlequins vs Leicester Tigers (M+ Deportes 2) (FHD) (c61)",
+      "cid": "c610eb4baa32ac22c17bcc7657d809048262f542",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "16:05 - Harlequins vs Leicester Tigers (M+ Deportes 2) (HD) (8a2)",
+      "cid": "8a2a65cc953c7da419d809d536d56b8ba40e8070",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "16:15 - Athletic Club vs Real Madrid (M+ LALIGA 3) (FHD) (80b)",
+      "cid": "80b709f5e05048a157b7aa2f8a5e24ce2f93ce55",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "16:15 - Athletic Club vs Real Madrid (M+ LALIGA 3) (HD) (233)",
+      "cid": "233e6e8d2b70bcab7796dccbdcb03aca27bcebd2",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "16:15 - Athletic Club vs Real Madrid (M+ LaLiga) (FHD) (64c)",
+      "cid": "64c8942cc3a7d51ca21ae219887336cd3c43f083",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "16:15 - Athletic Club vs Real Madrid (M+ LaLiga) (FHD) (cb2)",
+      "cid": "cb2d111a304bb5a1b9770e9f331148155045717d",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "16:15 - Athletic Club vs Real Madrid (M+ LaLiga) (FHD) (faf)",
+      "cid": "faff1685aede16cf4347e3071f5b9d2d78e2b983",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "16:15 - Athletic Club vs Real Madrid (M+ LaLiga) (HD) (e2e)",
+      "cid": "e2e77a9286f288041a9e981b6524b655723897ec",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "16:15 - Athletic Club vs Real Madrid (M+ LaLiga) (HD) (e80)",
+      "cid": "e80fc6192b49b080d9cc87f3f448dcb408a4c6e6",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "16:15 - Rayo Vallecano vs Levante (M+ LALIGA 3) (FHD) (80b)",
+      "cid": "80b709f5e05048a157b7aa2f8a5e24ce2f93ce55",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "16:15 - Rayo Vallecano vs Levante (M+ LALIGA 3) (HD) (233)",
+      "cid": "233e6e8d2b70bcab7796dccbdcb03aca27bcebd2",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "16:15 - Rayo Vallecano vs Levante (M+ LaLiga) (FHD) (64c)",
+      "cid": "64c8942cc3a7d51ca21ae219887336cd3c43f083",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "16:15 - Rayo Vallecano vs Levante (M+ LaLiga) (FHD) (cb2)",
+      "cid": "cb2d111a304bb5a1b9770e9f331148155045717d",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "16:15 - Rayo Vallecano vs Levante (M+ LaLiga) (FHD) (faf)",
+      "cid": "faff1685aede16cf4347e3071f5b9d2d78e2b983",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "16:15 - Rayo Vallecano vs Levante (M+ LaLiga) (HD) (e2e)",
+      "cid": "e2e77a9286f288041a9e981b6524b655723897ec",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "16:15 - Rayo Vallecano vs Levante (M+ LaLiga) (HD) (e80)",
+      "cid": "e80fc6192b49b080d9cc87f3f448dcb408a4c6e6",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "16:15 Saudi Pro League -  Al Ahli - Al Faisaly FC",
+      "cid": "338b5de78b0b40a6f9ca3cc0cf9be93341b9ceea",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "16:30 - Celta Baloncesto vs Azulmarino Palma (M+ Baloncesto 2) (FHD) (909)",
+      "cid": "909c0f4f8d8bace50cf4576576ad5d85649e31ea",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "16:30 - España vs Grecia (Teledeporte) (FHD) (0ec)",
+      "cid": "0eca0a78151c83e49a129951dd5fecdddc79282a",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "16:30 - España vs Grecia (Teledeporte) (FHD) (ef1)",
+      "cid": "ef1a67de5f0b3ee656c97c16df33e427df9425b1",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "16:30 - España vs Grecia (Teledeporte) (HD) (168)",
+      "cid": "168aae53458c256e8bf17d310a340b4f49ed1501",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "16:30 - Turquía vs España (Teledeporte) (FHD) (0ec)",
+      "cid": "0eca0a78151c83e49a129951dd5fecdddc79282a",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "16:30 - Turquía vs España (Teledeporte) (FHD) (ef1)",
+      "cid": "ef1a67de5f0b3ee656c97c16df33e427df9425b1",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "16:30 - Turquía vs España (Teledeporte) (HD) (168)",
+      "cid": "168aae53458c256e8bf17d310a340b4f49ed1501",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "17:00 - Jornada 4 (M+ Golf) (FHD) (652)",
+      "cid": "652a063706138ea00f9e4ee050514e1d2996ee14",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "17:00 - Perfumerías Avenida vs Baloncesto Leganés (M+ Baloncesto) (FHD) (c16)",
+      "cid": "c163653b1f2640f6e540ce7eb12f5dd5cb7207f1",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "17:00 - Perfumerías Avenida vs Baloncesto Leganés (M+ Vamos 2) (HD) (f13)",
+      "cid": "f1343bf9e20920f9f96630d2fccc2982513f4099",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "17:00 - San Pablo Burgos vs Joventut Badalona (DAZN Baloncesto 3) (FHD) (94d)",
+      "cid": "94d7de313f018ddd68a7b13b5237f2fe3064c955",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "17:00 - San Pablo Burgos vs Joventut Badalona (DAZN Baloncesto 3) (HD) (baf)",
+      "cid": "bafcab6b8c64994f362e3683a096cc0d2eedaceb",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "17:30 - Reus FC Reddis vs UD Barbastro (Esport3) (FHD) (280)",
+      "cid": "280f024f2acb4248760c48bea2b9d3c76e1b8e1d",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "17:30 - Reus FC Reddis vs UD Barbastro (Esport3) (FHD) (2f1)",
+      "cid": "2f16e7caa3ded1a6fbced59d9bc9d42eb4cb05ea",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "17:30 - Reus FC Reddis vs UD Barbastro (Esport3) (HD) (976)",
+      "cid": "976b0aa3726a1c3ab7290e9336370791515a4d9e",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "17:30 - Tottenham vs Arsenal (DAZN 1) (HD) (284)",
+      "cid": "28424d523d5c970e75206f4fbcffd99895f10f35",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "17:30 - Tottenham vs Arsenal (DAZN 1) (HD) (31c)",
+      "cid": "31c1bd0e1042d57254cf7c23d4d691eadbd1abb9",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "18:00 - Ademar León vs Ángel Ximénez Puente Genil (Eurosport 2) (FHD) (255)",
+      "cid": "255b9874f341dd1c22e1ec1b20e5e3445d64d9ea",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "18:00 - Barça BM vs Recoletas At. Valladolid (Esport3) (FHD) (280)",
+      "cid": "280f024f2acb4248760c48bea2b9d3c76e1b8e1d",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "18:00 - Barça BM vs Recoletas At. Valladolid (Esport3) (FHD) (2f1)",
+      "cid": "2f16e7caa3ded1a6fbced59d9bc9d42eb4cb05ea",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "18:00 - Barça BM vs Recoletas At. Valladolid (Esport3) (HD) (976)",
+      "cid": "976b0aa3726a1c3ab7290e9336370791515a4d9e",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "18:00 - Baskonia vs UCAM Murcia CB (DAZN Baloncesto 2) (FHD) (409)",
+      "cid": "409f8413468fac1e3f6f4e2fcc3e5ecc37a620a1",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "18:00 - Baskonia vs UCAM Murcia CB (DAZN Baloncesto 2) (HD) (add)",
+      "cid": "add01077678e4ad3ddb9df802db926573f3ca089",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "18:00 - Frosinone vs Inter Milan (MOVISTAR PLUS) (FHD) (95a)",
+      "cid": "95a4c66f2f7c7c3a39006d04ad8fa77109696e97",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "18:00 - Jornada 3 (M+ Golf) (FHD) (652)",
+      "cid": "652a063706138ea00f9e4ee050514e1d2996ee14",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "18:00 - Semifinal Masculina FIP Finals (Esport3) (FHD) (280)",
+      "cid": "280f024f2acb4248760c48bea2b9d3c76e1b8e1d",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "18:00 - Semifinal Masculina FIP Finals (Esport3) (FHD) (2f1)",
+      "cid": "2f16e7caa3ded1a6fbced59d9bc9d42eb4cb05ea",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "18:00 - Semifinal Masculina FIP Finals (Esport3) (HD) (976)",
+      "cid": "976b0aa3726a1c3ab7290e9336370791515a4d9e",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "18:00 - Semifinal Masculina FIP Finals (M+ Deportes) (FHD) (860)",
+      "cid": "860db1c4049622f5f383680d759cc9629d85fca2",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "18:00 - Semifinal Masculina FIP Finals (M+ Deportes) (FHD) (954)",
+      "cid": "95496de55805b021a8f3b78f3842c3cc5a11ea81",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "18:00 - Semifinal Masculina FIP Finals (M+ Deportes) (HD) (23d)",
+      "cid": "23dafc84a05a5492aa029ba82057ed0e5ab76804",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "18:00 - Sorteo Fase de Clasificación (Teledeporte) (FHD) (0ec)",
+      "cid": "0eca0a78151c83e49a129951dd5fecdddc79282a",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "18:00 - Sorteo Fase de Clasificación (Teledeporte) (FHD) (ef1)",
+      "cid": "ef1a67de5f0b3ee656c97c16df33e427df9425b1",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "18:00 - Sorteo Fase de Clasificación (Teledeporte) (HD) (168)",
+      "cid": "168aae53458c256e8bf17d310a340b4f49ed1501",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "18:00 - iLERNA Lleida vs La Laguna Tenerife (DAZN Baloncesto 3) (FHD) (94d)",
+      "cid": "94d7de313f018ddd68a7b13b5237f2fe3064c955",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "18:00 - iLERNA Lleida vs La Laguna Tenerife (DAZN Baloncesto 3) (HD) (baf)",
+      "cid": "bafcab6b8c64994f362e3683a096cc0d2eedaceb",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "18:00 Tarragona Open -  1/4 de final masculino - FIP Finals",
+      "cid": "acb510858f34c3c6fd5f79395b031abd6885c2b3",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "18:00 Tarragona Open -  1/4 de final masculino - FIP Finals",
+      "cid": "af393f93814d03160d48d2730759593b7bea5b47",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "18:15 - Huesca vs Real Murcia (RFEF TV) (FHD) (104)",
+      "cid": "10485266e6d037d536f38c0428b3008b13cc8697",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "18:15 - Huesca vs Real Murcia (RFEF TV) (FHD) (1e9)",
+      "cid": "1e99835c89e15cb5b77867e5410a9589dc13519b",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "18:15 - Mirandés vs CD Extremadura (RFEF TV) (FHD) (104)",
+      "cid": "10485266e6d037d536f38c0428b3008b13cc8697",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "18:15 - Mirandés vs CD Extremadura (RFEF TV) (FHD) (1e9)",
+      "cid": "1e99835c89e15cb5b77867e5410a9589dc13519b",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "18:30 - BAXI Ferrol vs Movistar Estudiantes (M+ Baloncesto 3) (FHD) (38b)",
+      "cid": "38baf312943a30256ffcb1a604e43939555aff9f",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "18:30 - BAXI Ferrol vs Movistar Estudiantes (M+ Baloncesto 3) (FHD) (3c4)",
+      "cid": "3c419f0afab24e78a27ff4e84a059e0ca03ca0b1",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "18:30 - BAXI Ferrol vs Movistar Estudiantes (Teledeporte) (FHD) (0ec)",
+      "cid": "0eca0a78151c83e49a129951dd5fecdddc79282a",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "18:30 - BAXI Ferrol vs Movistar Estudiantes (Teledeporte) (FHD) (ef1)",
+      "cid": "ef1a67de5f0b3ee656c97c16df33e427df9425b1",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "18:30 - BAXI Ferrol vs Movistar Estudiantes (Teledeporte) (HD) (168)",
+      "cid": "168aae53458c256e8bf17d310a340b4f49ed1501",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "18:30 - Getafe vs Valencia CF (M+ LALIGA 2) (FHD) (e24)",
+      "cid": "e240473411c361c678dc7819e14ed83c5744e126",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "18:30 - Nottingham Forest vs Brighton (DAZN 1) (HD) (284)",
+      "cid": "28424d523d5c970e75206f4fbcffd99895f10f35",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "18:30 - Nottingham Forest vs Brighton (DAZN 1) (HD) (31c)",
+      "cid": "31c1bd0e1042d57254cf7c23d4d691eadbd1abb9",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "18:30 - Villarreal vs Real Sociedad (M+ LALIGA 2) (FHD) (e24)",
+      "cid": "e240473411c361c678dc7819e14ed83c5744e126",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "18:30 Hero World Challenge -  Jornada 2",
+      "cid": "1735ff3141fa3820090fad58dc548a1390accae9",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "18:30 Hero World Challenge -  Jornada 2",
+      "cid": "872608e734992db636eb79426802cd08f4029afb",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "18:30 Saudi Pro League -  Al Nassr - Al Qadisiya",
+      "cid": "86262568aa72b956b06ac67b1c310a32248a0e98",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "18:30 Saudi Pro League -  Al Nassr - Al Qadisiya",
+      "cid": "e572a5178ff72eed7d1d751a18b4b3419699f370",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "18:30 Saudi Pro League -  Al Nassr - Al Qadisiya",
+      "cid": "f35418bcdbdf47c2d88adef411e9ed15cb2ccc38",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "18:45 - Cultural Leonesa vs Racing Ferrol (RFEF TV) (FHD) (104)",
+      "cid": "10485266e6d037d536f38c0428b3008b13cc8697",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "18:45 - Cultural Leonesa vs Racing Ferrol (RFEF TV) (FHD) (1e9)",
+      "cid": "1e99835c89e15cb5b77867e5410a9589dc13519b",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "19:00 - Cleveland Browns vs Cincinnati Bengals (DAZN 3) (FHD) (94f)",
+      "cid": "94f6d749ae77f583c43bab7732e2466c07ee9821",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "19:00 - Joventut Badalona B vs Kids&Us Manresa B (Teledeporte) (FHD) (0ec)",
+      "cid": "0eca0a78151c83e49a129951dd5fecdddc79282a",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "19:00 - Joventut Badalona B vs Kids&Us Manresa B (Teledeporte) (FHD) (ef1)",
+      "cid": "ef1a67de5f0b3ee656c97c16df33e427df9425b1",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "19:00 - Joventut Badalona B vs Kids&Us Manresa B (Teledeporte) (HD) (168)",
+      "cid": "168aae53458c256e8bf17d310a340b4f49ed1501",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "19:00 - Lointek Gernika vs Valencia Basket (M+ Baloncesto 2) (FHD) (909)",
+      "cid": "909c0f4f8d8bace50cf4576576ad5d85649e31ea",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "19:00 - Unicaja Málaga vs Valencia Basket (DAZN Baloncesto) (FHD) (131)",
+      "cid": "131cc8c9f54e179e26651d79623f346fe0d97a74",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "19:00 - Unicaja Málaga vs Valencia Basket (DAZN Baloncesto) (FHD) (197)",
+      "cid": "197bc4543a34b3667c4bd0ae5756fdd0b1c525f3",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "19:00 - Unicaja Málaga vs Valencia Basket (DAZN Baloncesto) (FHD) (8a9)",
+      "cid": "8a9732eb065d0b18dbd202d014fcf9716f52ae00",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "19:00 - Unicaja Málaga vs Valencia Basket (DAZN Baloncesto) (HD) (3cc)",
+      "cid": "3cc524b7fd999998c0d14c478e6f9391eb7fdf23",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "19:00 - Unicaja Málaga vs Valencia Basket (DAZN Baloncesto) (HD) (dd5)",
+      "cid": "dd59d152fcddfe025466895690e7a4b79377871d",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "19:00 - Unicaja Málaga vs Valencia Basket (MOVISTAR PLUS) (FHD) (95a)",
+      "cid": "95a4c66f2f7c7c3a39006d04ad8fa77109696e97",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "19:00 Miami Open -  Descenso - Día 2",
+      "cid": "05004eac5955c789c41c4799cfedcf3b4468cb4a",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "19:00 Miami Open -  Descenso - Día 2",
+      "cid": "62a5750be4d2218b1064f83afaac4770fd92350d",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "19:30 - Monbus Obradoiro vs Bilbao Basket (DAZN Baloncesto 2) (FHD) (409)",
+      "cid": "409f8413468fac1e3f6f4e2fcc3e5ecc37a620a1",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "19:30 - Monbus Obradoiro vs Bilbao Basket (DAZN Baloncesto 2) (HD) (add)",
+      "cid": "add01077678e4ad3ddb9df802db926573f3ca089",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "19:30 - UD Ibiza vs Nástic Tarragona (Esport3) (FHD) (280)",
+      "cid": "280f024f2acb4248760c48bea2b9d3c76e1b8e1d",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "19:30 - UD Ibiza vs Nástic Tarragona (Esport3) (FHD) (2f1)",
+      "cid": "2f16e7caa3ded1a6fbced59d9bc9d42eb4cb05ea",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "19:30 - UD Ibiza vs Nástic Tarragona (Esport3) (HD) (976)",
+      "cid": "976b0aa3726a1c3ab7290e9336370791515a4d9e",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "20:00 - BM Logroño La Rioja vs Bidasoa Irún (Eurosport 2) (FHD) (255)",
+      "cid": "255b9874f341dd1c22e1ec1b20e5e3445d64d9ea",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "20:00 Velada - Peso Superligero A. Azim - G. Valenzuela",
+      "cid": "d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "20:15 - CH Caldes vs CP Voltregá (Esport3) (FHD) (280)",
+      "cid": "280f024f2acb4248760c48bea2b9d3c76e1b8e1d",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "20:15 - CH Caldes vs CP Voltregá (Esport3) (FHD) (2f1)",
+      "cid": "2f16e7caa3ded1a6fbced59d9bc9d42eb4cb05ea",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "20:15 - CH Caldes vs CP Voltregá (Esport3) (HD) (976)",
+      "cid": "976b0aa3726a1c3ab7290e9336370791515a4d9e",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "20:30 - Pontevedra vs Unionistas (RFEF TV) (FHD) (104)",
+      "cid": "10485266e6d037d536f38c0428b3008b13cc8697",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "20:30 - Pontevedra vs Unionistas (RFEF TV) (FHD) (1e9)",
+      "cid": "1e99835c89e15cb5b77867e5410a9589dc13519b",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "20:30 - Real Zaragoza vs Águilas FC (RFEF TV) (FHD) (104)",
+      "cid": "10485266e6d037d536f38c0428b3008b13cc8697",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "20:30 - Real Zaragoza vs Águilas FC (RFEF TV) (FHD) (1e9)",
+      "cid": "1e99835c89e15cb5b77867e5410a9589dc13519b",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "20:30 Bundesliga -  FC Bayern - Paderborn 07",
+      "cid": "36cad67fed5a739757a9db844a551aa845a8d51b",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "20:45 Primera -  Bologna - AS Roma",
+      "cid": "14407b00d454cb7dc0d70aa26e8bbc554f457f00",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "20:45 Primera -  Bologna - AS Roma",
+      "cid": "868a6187d6aeec65ded84bd777814c9f7b7a9027",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "20:45 Primera -  Bologna - AS Roma",
+      "cid": "a203f6b935a8ad8659c4c76c1d9c13afa6368ef2",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "20:45 Primera -  Bologna - AS Roma",
+      "cid": "b28db77c5084da7993395d77df96c30bb134f0a9",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "21:00 - At. Madrid vs Real Betis (M+ LALIGA 3) (FHD) (80b)",
+      "cid": "80b709f5e05048a157b7aa2f8a5e24ce2f93ce55",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "21:00 - At. Madrid vs Real Betis (M+ LALIGA 3) (HD) (233)",
+      "cid": "233e6e8d2b70bcab7796dccbdcb03aca27bcebd2",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "21:00 - At. Madrid vs Real Betis (M+ LaLiga) (FHD) (64c)",
+      "cid": "64c8942cc3a7d51ca21ae219887336cd3c43f083",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "21:00 - At. Madrid vs Real Betis (M+ LaLiga) (FHD) (cb2)",
+      "cid": "cb2d111a304bb5a1b9770e9f331148155045717d",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "21:00 - At. Madrid vs Real Betis (M+ LaLiga) (FHD) (faf)",
+      "cid": "faff1685aede16cf4347e3071f5b9d2d78e2b983",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "21:00 - At. Madrid vs Real Betis (M+ LaLiga) (HD) (e2e)",
+      "cid": "e2e77a9286f288041a9e981b6524b655723897ec",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "21:00 - At. Madrid vs Real Betis (M+ LaLiga) (HD) (e80)",
+      "cid": "e80fc6192b49b080d9cc87f3f448dcb408a4c6e6",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "21:00 - Brentford vs Manchester City (DAZN 1) (HD) (284)",
+      "cid": "28424d523d5c970e75206f4fbcffd99895f10f35",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "21:00 - Brentford vs Manchester City (DAZN 1) (HD) (31c)",
+      "cid": "31c1bd0e1042d57254cf7c23d4d691eadbd1abb9",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "21:00 - Casademont Zaragoza vs Río Breogán (DAZN Baloncesto) (FHD) (131)",
+      "cid": "131cc8c9f54e179e26651d79623f346fe0d97a74",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "21:00 - Casademont Zaragoza vs Río Breogán (DAZN Baloncesto) (FHD) (197)",
+      "cid": "197bc4543a34b3667c4bd0ae5756fdd0b1c525f3",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "21:00 - Casademont Zaragoza vs Río Breogán (DAZN Baloncesto) (FHD) (8a9)",
+      "cid": "8a9732eb065d0b18dbd202d014fcf9716f52ae00",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "21:00 - Casademont Zaragoza vs Río Breogán (DAZN Baloncesto) (HD) (3cc)",
+      "cid": "3cc524b7fd999998c0d14c478e6f9391eb7fdf23",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "21:00 - Casademont Zaragoza vs Río Breogán (DAZN Baloncesto) (HD) (dd5)",
+      "cid": "dd59d152fcddfe025466895690e7a4b79377871d",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "21:00 - Casademont Zaragoza vs Río Breogán (M+ Vamos) (FHD) (0d1)",
+      "cid": "0d1a7eb1d630e1760e69311ae8c6b3277d57fe9e",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "21:00 - FC Barcelona vs Celta (M+ LaLiga) (FHD) (64c)",
+      "cid": "64c8942cc3a7d51ca21ae219887336cd3c43f083",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "21:00 - FC Barcelona vs Celta (M+ LaLiga) (FHD) (cb2)",
+      "cid": "cb2d111a304bb5a1b9770e9f331148155045717d",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "21:00 - FC Barcelona vs Celta (M+ LaLiga) (FHD) (faf)",
+      "cid": "faff1685aede16cf4347e3071f5b9d2d78e2b983",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "21:00 - FC Barcelona vs Celta (M+ LaLiga) (HD) (e2e)",
+      "cid": "e2e77a9286f288041a9e981b6524b655723897ec",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "21:00 - FC Barcelona vs Celta (M+ LaLiga) (HD) (e80)",
+      "cid": "e80fc6192b49b080d9cc87f3f448dcb408a4c6e6",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "21:00 - FC Barcelona vs Celta (MOVISTAR PLUS) (FHD) (95a)",
+      "cid": "95a4c66f2f7c7c3a39006d04ad8fa77109696e97",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "21:00 - FC Cartagena vs Hércules (RFEF TV) (FHD) (104)",
+      "cid": "10485266e6d037d536f38c0428b3008b13cc8697",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "21:00 - FC Cartagena vs Hércules (RFEF TV) (FHD) (1e9)",
+      "cid": "1e99835c89e15cb5b77867e5410a9589dc13519b",
+      "day": "05/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "21:00 - Sevilla FC vs Málaga (M+ LALIGA 2) (FHD) (e24)",
+      "cid": "e240473411c361c678dc7819e14ed83c5744e126",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "21:00 - Sevilla FC vs Málaga (M+ LaLiga) (FHD) (64c)",
+      "cid": "64c8942cc3a7d51ca21ae219887336cd3c43f083",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "21:00 - Sevilla FC vs Málaga (M+ LaLiga) (FHD) (cb2)",
+      "cid": "cb2d111a304bb5a1b9770e9f331148155045717d",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "21:00 - Sevilla FC vs Málaga (M+ LaLiga) (FHD) (faf)",
+      "cid": "faff1685aede16cf4347e3071f5b9d2d78e2b983",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "21:00 - Sevilla FC vs Málaga (M+ LaLiga) (HD) (e2e)",
+      "cid": "e2e77a9286f288041a9e981b6524b655723897ec",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "21:00 - Sevilla FC vs Málaga (M+ LaLiga) (HD) (e80)",
+      "cid": "e80fc6192b49b080d9cc87f3f448dcb408a4c6e6",
+      "day": "07/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "21:00 1RFEF - Grupo 2 Villarreal B - Alcorcón",
+      "cid": "6adb885bc4b91164c17bcf99375b68c41abe6ac1",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "21:00 Amistoso Femenino -  España - Venezuela",
+      "cid": "4048be88f84250719e864868e537612f389df48e",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "21:00 Primera -  Alavés - Espanyol",
+      "cid": "0b5f802f2de6488b4023d0f05195486e19d81ed7",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "21:00 Primera -  Alavés - Espanyol",
+      "cid": "31c19ffb3472c289c5bbbbc174449c8ed0d19e38",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "21:00 Primera -  Alavés - Espanyol",
+      "cid": "7108ad98920a87cc7dc857748e69a5d725890b98",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "21:00 Primera -  Alavés - Espanyol",
+      "cid": "cc9b7f5fe416069a2110da0909b0f915043c468b",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "21:00 Primera -  Alavés - Espanyol",
+      "cid": "d08013df6e437a1fdf1e0c34f573fdf6a40c7fce",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "21:00 Primera -  Alavés - Espanyol",
+      "cid": "ffbf8c687c788d9a1a7c651e24802ee773ff3f04",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "21:05 - RC Toulon vs Bordeaux Bègles (M+ Deportes) (FHD) (860)",
+      "cid": "860db1c4049622f5f383680d759cc9629d85fca2",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "21:05 - RC Toulon vs Bordeaux Bègles (M+ Deportes) (FHD) (954)",
+      "cid": "95496de55805b021a8f3b78f3842c3cc5a11ea81",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "21:05 - RC Toulon vs Bordeaux Bègles (M+ Deportes) (HD) (23d)",
+      "cid": "23dafc84a05a5492aa029ba82057ed0e5ab76804",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "21:15 Liga portuguesa -  Sporting CP - Marítimo",
+      "cid": "b6baa046075d82da300fc1b16de96067a8b9540e",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "21:30 - Houston Rockets vs Phoenix Suns (NBA ESPN) (FHD) (43d)",
+      "cid": "43d3494afe4311794da6cf22eca2ce027f7e7659",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "21:30 - Houston Rockets vs Phoenix Suns (NBA League Pass) (FHD) (3a4)",
+      "cid": "3a4d97d4c76e21e161f4e99966d81db23e14471b",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "21:30 - Houston Rockets vs Phoenix Suns (NBA League Pass) (FHD) (76a)",
+      "cid": "76afa0fa7f8caaf423fafd8ff9805972e0d3755c",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "21:30 - Houston Rockets vs Phoenix Suns (NBA League Pass) (FHD) (8e6)",
+      "cid": "8e695129aeb8a16d5a8b35363c38bb97218a802b",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "22:25 - New England Patriots vs Buffalo Bills (DAZN 1) (HD) (284)",
+      "cid": "28424d523d5c970e75206f4fbcffd99895f10f35",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "22:25 - New England Patriots vs Buffalo Bills (DAZN 1) (HD) (31c)",
+      "cid": "31c1bd0e1042d57254cf7c23d4d691eadbd1abb9",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "23:00 - River Plate vs Independiente (M+ Liga de Campeones) (FHD) (1f0)",
+      "cid": "1f0de44e02a173e86e17123f9cd162561f3227dd",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "23:00 - River Plate vs Independiente (M+ Liga de Campeones) (FHD) (d5d)",
+      "cid": "d5de19e63a3a302fa47eb4b1b9ff99ec9e623a3b",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "23:00 - River Plate vs Independiente (M+ Liga de Campeones) (FHD) (f95)",
+      "cid": "f95fc7fd20d9e5f819f051041fe47fe45377ca12",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "23:00 - River Plate vs Independiente (M+ Liga de Campeones) (HD) (840)",
+      "cid": "840056c618948600fc5ea470609e83e3576044c0",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "23:00 - River Plate vs Independiente (M+ Vamos) (FHD) (0d1)",
+      "cid": "0d1a7eb1d630e1760e69311ae8c6b3277d57fe9e",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "23:00 - Utah Jazz vs Milwaukee Bucks (NBA ESPN) (FHD) (43d)",
+      "cid": "43d3494afe4311794da6cf22eca2ce027f7e7659",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "23:00 - Utah Jazz vs Milwaukee Bucks (NBA League Pass) (FHD) (3a4)",
+      "cid": "3a4d97d4c76e21e161f4e99966d81db23e14471b",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "23:00 - Utah Jazz vs Milwaukee Bucks (NBA League Pass) (FHD) (76a)",
+      "cid": "76afa0fa7f8caaf423fafd8ff9805972e0d3755c",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "23:00 - Utah Jazz vs Milwaukee Bucks (NBA League Pass) (FHD) (8e6)",
+      "cid": "8e695129aeb8a16d5a8b35363c38bb97218a802b",
+      "day": "06/12/2026",
+      "source": "Eventos 2"
+    },
+    {
+      "title": "5km)",
+      "cid": "05004eac5955c789c41c4799cfedcf3b4468cb4a",
+      "day": "",
+      "source": "Eventos 1"
+    },
+    {
+      "title": "5km)",
+      "cid": "62a5750be4d2218b1064f83afaac4770fd92350d",
+      "day": "",
+      "source": "Eventos 1"
+    }
+  ]
+}
